@@ -1,9 +1,22 @@
-# Command-Code-Sessions
+# Sessions — commandcode
 
-Automatisch erzeugt von `bin/sessions-sync.sh` auf dem VPS. Nicht von Hand bearbeiten.
+Automatisch erzeugt von `session-upload.sh --agent commandcode` auf dem VPS.
+Nicht von Hand bearbeiten. Stand: 2026-12-04 13:19
 
-| Projekt | Session | Titel | Zuletzt | Datei |
-| --- | --- | --- | --- | --- |
-| root | `6092f23a` | Closed Window Recovery | 2026-12-04 13:01 | [`6092f23a`](sessions/root/6092f23a-7e19-43b8-9b2d-9f0ee7cb9a47.jsonl) |
+Quelle: `/root/.commandcode/projects`
 
-Gesamt: 1 Sessions, 96K
+## Projekte
+
+| Projekt | Sessions | Zuletzt |
+| --- | --- | --- |
+| `root` | 3 | 2026-12-04+13:18 |
+
+## Alle Sessions
+
+| Projekt | Datei | Größe | Zuletzt |
+| --- | --- | --- | --- |
+| `root` | [6092f23a-7e19-43b8-9b2d-9f0ee7cb9a47.checkpoints.jsonl](sessions/root/6092f23a-7e19-43b8-9b2d-9f0ee7cb9a47.checkpoints.jsonl) | 4,0K | 2026-12-04 13:13 |
+| `root` | [6092f23a-7e19-43b8-9b2d-9f0ee7cb9a47.jsonl](sessions/root/6092f23a-7e19-43b8-9b2d-9f0ee7cb9a47.jsonl) | 260K | 2026-12-04 13:18 |
+| `root` | [6092f23a-7e19-43b8-9b2d-9f0ee7cb9a47.meta.json](sessions/root/6092f23a-7e19-43b8-9b2d-9f0ee7cb9a47.meta.json) | 4,0K | 2026-12-04 13:13 |
+
+Gesamt: 3 Dateien, 276K
